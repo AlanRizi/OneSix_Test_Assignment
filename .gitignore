@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Data files
+*.csv
+*.pkl
+!data/processed/ml_ready_data.csv
+!data/processed/modeling_data.pkl
+!data/models/best_models.pkl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
